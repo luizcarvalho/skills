@@ -1,0 +1,421 @@
+{
+ "fps": 30,
+ "frames": 704,
+ "size": [
+  1080,
+  1920
+ ],
+ "effects": [
+  {
+   "id": "01",
+   "name": "Running list",
+   "first_frame": 0,
+   "last_frame": 703,
+   "start_s": 0.0,
+   "end_s": 23.467,
+   "name_word_start_s": null,
+   "lag_after_word_s": null,
+   "notes": "panel present whole reel except takeovers"
+  },
+  {
+   "id": "02",
+   "name": "Live cursor",
+   "first_frame": 0,
+   "last_frame": 37,
+   "start_s": 0.0,
+   "end_s": 1.267,
+   "name_word_start_s": 0.0,
+   "lag_after_word_s": 0.0,
+   "notes": "pill already on row 02 at frame 0"
+  },
+  {
+   "id": "03",
+   "name": "Clone row",
+   "first_frame": 38,
+   "last_frame": 72,
+   "start_s": 1.267,
+   "end_s": 2.433,
+   "name_word_start_s": 0.92,
+   "lag_after_word_s": 0.35,
+   "notes": "pill moves f38; punch-in cut f37"
+  },
+  {
+   "id": "04",
+   "name": "Day dial",
+   "first_frame": 73,
+   "last_frame": 102,
+   "start_s": 2.433,
+   "end_s": 3.433,
+   "name_word_start_s": 2.14,
+   "lag_after_word_s": 0.29,
+   "notes": "pill f73; conic wipe f73-f81"
+  },
+  {
+   "id": "05",
+   "name": "Predict keys",
+   "first_frame": 103,
+   "last_frame": 135,
+   "start_s": 3.433,
+   "end_s": 4.533,
+   "name_word_start_s": 3.22,
+   "lag_after_word_s": 0.21,
+   "notes": "hard cut f101; pill f103"
+  },
+  {
+   "id": "06",
+   "name": "Orbit ring",
+   "first_frame": 136,
+   "last_frame": 166,
+   "start_s": 4.533,
+   "end_s": 5.567,
+   "name_word_start_s": 4.28,
+   "lag_after_word_s": 0.25,
+   "notes": "pill f136"
+  },
+  {
+   "id": "07",
+   "name": "Code body",
+   "first_frame": 167,
+   "last_frame": 204,
+   "start_s": 5.567,
+   "end_s": 6.833,
+   "name_word_start_s": 5.3,
+   "lag_after_word_s": 0.27,
+   "notes": "pill f167; scan wipe in from top"
+  },
+  {
+   "id": "08",
+   "name": "Post wall",
+   "first_frame": 205,
+   "last_frame": 234,
+   "start_s": 6.833,
+   "end_s": 7.833,
+   "name_word_start_s": 6.4,
+   "lag_after_word_s": 0.43,
+   "notes": "pill f205"
+  },
+  {
+   "id": "09",
+   "name": "Letter dive",
+   "first_frame": 235,
+   "last_frame": 265,
+   "start_s": 7.833,
+   "end_s": 8.867,
+   "name_word_start_s": 7.6,
+   "lag_after_word_s": 0.23,
+   "notes": "takeover cut f235 (panel hidden); live+panel back f257 with row 09"
+  },
+  {
+   "id": "10",
+   "name": "Comment drop",
+   "first_frame": 266,
+   "last_frame": 374,
+   "start_s": 8.867,
+   "end_s": 12.5,
+   "name_word_start_s": 8.6,
+   "lag_after_word_s": 0.27,
+   "notes": "pill f266; CTA captions inside: f300 'Comment EDIT', f315, f333; footer gold f357"
+  },
+  {
+   "id": "11",
+   "name": "Layer explode",
+   "first_frame": 375,
+   "last_frame": 412,
+   "start_s": 12.5,
+   "end_s": 13.767,
+   "name_word_start_s": 12.26,
+   "lag_after_word_s": 0.24,
+   "notes": "pill f375; 3-D void f379-f406; live again f407"
+  },
+  {
+   "id": "12",
+   "name": "Sketch words",
+   "first_frame": 413,
+   "last_frame": 445,
+   "start_s": 13.767,
+   "end_s": 14.867,
+   "name_word_start_s": 13.6,
+   "lag_after_word_s": 0.17,
+   "notes": "hard cut f413; pill f414"
+  },
+  {
+   "id": "13",
+   "name": "Blade slice",
+   "first_frame": 446,
+   "last_frame": 475,
+   "start_s": 14.867,
+   "end_s": 15.867,
+   "name_word_start_s": 14.68,
+   "lag_after_word_s": 0.19,
+   "notes": "hard cut f446; pill f447; hairline f459; halves rejoin f470"
+  },
+  {
+   "id": "14",
+   "name": "Head stack",
+   "first_frame": 476,
+   "last_frame": 508,
+   "start_s": 15.867,
+   "end_s": 16.967,
+   "name_word_start_s": 15.76,
+   "lag_after_word_s": 0.11,
+   "notes": "pill f476"
+  },
+  {
+   "id": "15",
+   "name": "Rack focus",
+   "first_frame": 509,
+   "last_frame": 546,
+   "start_s": 16.967,
+   "end_s": 18.233,
+   "name_word_start_s": 16.66,
+   "lag_after_word_s": 0.31,
+   "notes": "pill f509"
+  },
+  {
+   "id": "16",
+   "name": "Banknote",
+   "first_frame": 547,
+   "last_frame": 575,
+   "start_s": 18.233,
+   "end_s": 19.2,
+   "name_word_start_s": 17.96,
+   "lag_after_word_s": 0.27,
+   "notes": "takeover hard cut f547 (value box empty), digits type f548-f560"
+  },
+  {
+   "id": "17",
+   "name": "Impact frame",
+   "first_frame": 576,
+   "last_frame": 599,
+   "start_s": 19.2,
+   "end_s": 20.0,
+   "name_word_start_s": 18.9,
+   "lag_after_word_s": 0.3,
+   "notes": "takeover hard cut f576; negative flashes f579, f581, f583, f592, f594 (strongest frame diffs)"
+  },
+  {
+   "id": "18",
+   "name": "Dolly zoom",
+   "first_frame": 600,
+   "last_frame": 647,
+   "start_s": 20.0,
+   "end_s": 21.6,
+   "name_word_start_s": 20.2,
+   "lag_after_word_s": -0.2,
+   "notes": "live again f600 with pill still on 17; pill 18 at f613"
+  },
+  {
+   "id": "19",
+   "name": "Press front",
+   "first_frame": 648,
+   "last_frame": 686,
+   "start_s": 21.6,
+   "end_s": 22.9,
+   "name_word_start_s": 21.28,
+   "lag_after_word_s": 0.32,
+   "notes": "takeover hard cut f648"
+  },
+  {
+   "id": "20",
+   "name": "Paper tear",
+   "first_frame": 687,
+   "last_frame": 703,
+   "start_s": 22.9,
+   "end_s": 23.467,
+   "name_word_start_s": 22.28,
+   "lag_after_word_s": 0.62,
+   "notes": "tear f687-f693 (word 'tear' at 22.76 s); live+panel with row 20 from f692"
+  }
+ ],
+ "audio": {
+  "bed": {
+   "tempo_bpm": "~81 (beats every ~0.72 s; 162 double-time)",
+   "character": "bass-heavy bed, almost all energy <200 Hz",
+   "level_curve_dB_per_0.5s": "0-2.0 s: -29..-37 (only SFX) | 2.3 s bed enters | 4.5-5.5 dip -30..-34 | 6.0-10.0 -17..-20 | 10.5-12.1 drops out (-38..-47) under the CTA | 12.5 back -26..-22 | 15.0 dip -31 (blade slice) | 16.0-22.0 builds to peak -13 at 19.5-21.5 | 22-23.4 falls -16..-19",
+   "note": "the 'silent gap (16.0-16.5)' string visible in Code body belongs to an earlier cut; in the published audio the gap is 10.5-12.1 s"
+  },
+  "sfx_onsets_measured": [
+   {
+    "t": [
+     0.25,
+     0.37,
+     0.49,
+     0.61,
+     0.78
+    ],
+    "effect": "Live cursor",
+    "character": "very short (<0.1 s) clicks, centroid 9-13 kHz -> mouse clicks"
+   },
+   {
+    "t": [
+     1.21
+    ],
+    "effect": "Clone row",
+    "character": "0.5 s low+mid swell, centroid 1.4 kHz -> whoosh/thump on the punch-in"
+   },
+   {
+    "t": [
+     2.43,
+     2.56,
+     2.71,
+     2.85,
+     3.1
+    ],
+    "effect": "Day dial",
+    "character": "periodic transients every ~0.14 s, bright (3-4.6 kHz) -> clock ticks; bed enters 2.29"
+   },
+   {
+    "t": [
+     3.39,
+     3.47,
+     3.62,
+     3.82,
+     4.19,
+     4.31
+    ],
+    "effect": "Predict keys",
+    "character": "irregular short clicks 2.3-4.8 kHz -> keyboard typing"
+   },
+   {
+    "t": [
+     4.47,
+     4.62
+    ],
+    "effect": "Orbit ring",
+    "character": "0.2-0.3 s mid swell -> whoosh"
+   },
+   {
+    "t": [
+     5.45,
+     5.57,
+     6.11
+    ],
+    "effect": "Code body",
+    "character": "low-mid hit at the wipe + a 10 ms 11 kHz glitch tick at 6.11"
+   },
+   {
+    "t": [
+     6.92,
+     7.05,
+     7.39,
+     7.52
+    ],
+    "effect": "Post wall",
+    "character": "repeated ticks over the bed while the grid fills"
+   },
+   {
+    "t": [
+     7.98,
+     8.15
+    ],
+    "effect": "Letter dive",
+    "character": "two bright hits (type-on, then dive)"
+   },
+   {
+    "t": [
+     8.95
+    ],
+    "effect": "Comment drop",
+    "character": "hit on the composer entrance"
+   },
+   {
+    "t": [
+     9.69,
+     9.81,
+     10.55
+    ],
+    "effect": "Comment drop (post / reply)",
+    "character": "two pops on 'post', a quiet 7.8 kHz pop for the reply"
+   },
+   {
+    "t": [
+     12.57
+    ],
+    "effect": "Layer explode",
+    "character": "0.3 s low-mid whoosh on the 3-D whip"
+   },
+   {
+    "t": [
+     13.77,
+     13.9,
+     14.02,
+     14.31,
+     14.42,
+     14.52
+    ],
+    "effect": "Sketch words",
+    "character": "dense broadband scratches 2.6-5.2 kHz -> pencil scribble"
+   },
+   {
+    "t": [
+     15.35
+    ],
+    "effect": "Blade slice",
+    "character": "70 ms bright transient (3.9 kHz) on the hairline -> blade 'shing'"
+   },
+   {
+    "t": [
+     15.78,
+     16.11,
+     16.26,
+     16.42,
+     16.84
+    ],
+    "effect": "Head stack",
+    "character": "tile-landing taps 4.4 kHz, low thump 16.84 on the topple"
+   },
+   {
+    "t": [
+     16.93
+    ],
+    "effect": "Rack focus",
+    "character": "low swell"
+   },
+   {
+    "t": [
+     18.29,
+     18.38,
+     18.51,
+     18.64,
+     18.77
+    ],
+    "effect": "Banknote",
+    "character": "5 hits ~0.12 s apart synced to the digits typing -> register/typewriter clicks"
+   },
+   {
+    "t": [
+     19.3,
+     19.71
+    ],
+    "effect": "Impact frame",
+    "character": "loudest SFX of the reel (-15 dB), centroid ~670 Hz -> bass impact hits, exactly on the negative flashes"
+   },
+   {
+    "t": [
+     20.39,
+     20.47
+    ],
+    "effect": "Dolly zoom",
+    "character": "heavy low hit at the start of the move"
+   },
+   {
+    "t": [
+     21.49,
+     21.57,
+     21.73
+    ],
+    "effect": "Press front",
+    "character": "heavy low hit on the cut (press clunk / shutter)"
+   },
+   {
+    "t": [
+     22.98,
+     23.09,
+     23.18
+    ],
+    "effect": "Paper tear",
+    "character": "0.5 s broadband noise 4.7-5.9 kHz -> paper rip"
+   }
+  ]
+ }
+}

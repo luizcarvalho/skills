@@ -28,6 +28,7 @@ A IA identifica o repositório, clona ou copia os arquivos necessários, resolve
 
 | Skill | Comando | Link direto para enviar à IA | O que faz |
 |---|---|---|---|
+| **Reel 20 efeitos** | `/reel-20-efeitos` | `https://github.com/luizcarvalho/skills/tree/main/edicao/reel-20-efeitos` | Edita sua gravação no formato "20 efeitos de vídeo em 20 segundos" |
 | **Sabatina** | `/sabatina` | `https://github.com/luizcarvalho/skills/tree/main/desenvolvimento/sabatina` | Blinda planos, arquiteturas e ideias com árvore de decisões |
 | **Graph** | `/graph` | `https://github.com/luizcarvalho/skills/tree/main/animacoes/skills/graph` | Gera gráfico de barras animado e contador em vídeo vertical |
 | **Flight Path** | `/flight-path` | `https://github.com/luizcarvalho/skills/tree/main/animacoes/skills/flight-path` | Animação de rota de voo entre cidades com distância e tempo |
