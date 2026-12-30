@@ -14,6 +14,8 @@ comentário ("Comente EDIT").
 
 | Arquivo | O que tem |
 | --- | --- |
+| `effect.md` | **Comece aqui.** Os 20 efeitos em português: o que são, quando usar, como aplicar em outros vídeos, o que adaptar, som e erros comuns. |
+| `examples/` | Um corte de exemplo por efeito (mp4 com som + jpg), tirado do reel final, e o reel inteiro. Veja `examples/README.md`. |
 | `effects/01-running-list.md` ... `effects/20-paper-tear.md` | Uma receita por efeito: visual, linha do tempo em quadros, como construir, som, armadilhas. Cada um se sustenta sozinho. |
 | `effects/00-hook-caption.md` | A legenda de gancho dos primeiros 2 s. |
 | `shared.md` | Base comum: máscara da pessoa, fundo limpo, rastreio da cabeça, posicionamento dos efeitos sonoros. |
@@ -21,7 +23,8 @@ comentário ("Comente EDIT").
 | `scripts/pipeline/` | O pipeline completo que gera o reel a partir de uma gravação (ordem abaixo). |
 | `scripts/fx_stills.py`, `scripts/fx_plate_rack_dolly_blade.py` | Código de teste dos efeitos de processamento de imagem (Impact frame, gravura da cédula, meio-tom, Rack focus, Dolly zoom, Blade slice). |
 
-Os textos das receitas estão em inglês; os nomes dos efeitos também, porque é assim que
+Para aplicar um efeito num vídeo qualquer, leia a seção dele no `effect.md` e veja o corte em
+`examples/`. Os textos das receitas em `effects/` estão em inglês; os nomes dos efeitos também, porque é assim que
 eles são falados no vídeo.
 
 ## Regras de ritmo
